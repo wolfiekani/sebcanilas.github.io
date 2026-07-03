@@ -77,6 +77,12 @@ export default defineType({
       type: 'string',
     }),
     defineField({
+      name: 'role',
+      title: 'Your Role',
+      description: 'e.g. "Team Lead", "EEE Representative", "Solo Developer"',
+      type: 'string',
+    }),
+    defineField({
       name: 'site',
       title: 'Site',
       type: 'url',
